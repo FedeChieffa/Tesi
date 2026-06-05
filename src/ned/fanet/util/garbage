@@ -1,0 +1,25 @@
+void tesi::DroneMobility::scheduleNext()
+{
+    scheduleAt(simTime() + updateInterval, timer);
+}
+
+void tesi::DroneMobility::notifyArrived() {
+    EV_INFO << "Arrived at target (" << target.x << "," << target.y << ")\n";
+}
+
+void tesi::DroneMobility::handleControl(cMessage *msg)
+{
+    EV_WARN << "DroneMobility::handleControl(): received control message '"
+            << msg->getName() << "', control logic not implemented yet -> deleting\n";
+    delete msg;
+}
+
+void tesi::DroneMobility::setDestination(const Coord& pos)
+{
+    targetPosition = pos;
+    hasTarget = true;
+}
+
+
+
+

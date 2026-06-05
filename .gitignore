@@ -1,0 +1,27 @@
+# OMNeT++ / INET build outputs
+out/
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.pdb
+
+# Simulation results
+simulations/results/
+*.vec
+*.vci
+*.sca
+*.anf
+*.elog
+
+# Generated documentation and temporary files
+doc/
+doxy/
+*.tmp
+*.bak
+Makefile.*
+
+# IDE/workspace metadata that should not be shared as project state
+.metadata/
